@@ -29,11 +29,11 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             aria-pressed={isActive}
             className={cn(
               'relative z-10 flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold transition-colors duration-200',
-              isActive ? 'text-white' : 'text-subtle hover:text-white'
+              isActive ? 'text-background' : 'text-subtle hover:text-white'
             )}
           >
             {isActive && (
-              <span className="absolute inset-0 -z-10 rounded-full bg-brand-gradient opacity-90" />
+              <span className="absolute inset-0 -z-10 rounded-full bg-white" />
             )}
             <span aria-hidden className="text-sm leading-none">
               {opt.flag}

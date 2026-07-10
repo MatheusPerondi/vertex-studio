@@ -11,11 +11,11 @@ const base =
 
 const variants: Record<Variant, string> = {
   primary:
-    'bg-brand-gradient text-white shadow-glow hover:shadow-glow-secondary hover:-translate-y-0.5 active:translate-y-0',
+    'bg-white text-background hover:bg-white/90 active:bg-white/80 shadow-card',
   secondary:
-    'bg-white/[0.06] text-white border border-white/10 backdrop-blur-md hover:bg-white/[0.1] hover:border-white/20 hover:-translate-y-0.5',
+    'bg-white/[0.04] text-white border border-white/[0.12] hover:bg-white/[0.08] hover:border-white/20',
   outline:
-    'border border-primary/40 text-white hover:bg-primary/10 hover:border-primary/60 hover:-translate-y-0.5',
+    'border border-white/15 text-white hover:bg-white/[0.06] hover:border-white/25',
   ghost: 'text-muted hover:text-white',
 };
 

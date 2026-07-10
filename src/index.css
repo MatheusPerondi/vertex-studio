@@ -23,7 +23,7 @@
   }
 
   ::selection {
-    background: rgba(59, 130, 246, 0.35);
+    background: rgba(255, 255, 255, 0.16);
     color: #fff;
   }
 
@@ -45,7 +45,7 @@
   }
 
   :focus-visible {
-    outline: 2px solid #60a5fa;
+    outline: 2px solid rgba(255, 255, 255, 0.5);
     outline-offset: 2px;
     border-radius: 4px;
   }
@@ -67,32 +67,38 @@
     @apply mx-auto w-full max-w-content px-5 sm:px-6 lg:px-8;
   }
 
+  /* Kept as a class name for compatibility, but now a solid, editorial white. */
   .heading-gradient {
-    @apply bg-brand-gradient bg-clip-text text-transparent;
+    @apply text-white;
   }
 
   .glass {
-    @apply border border-white/10 bg-white/[0.03] backdrop-blur-xl;
+    @apply border border-white/10 bg-white/[0.02] backdrop-blur-xl;
   }
 
   .card-surface {
-    @apply rounded-2xl border border-white/10 bg-card/60 backdrop-blur-sm;
+    @apply rounded-xl border border-white/[0.08] bg-card/70;
   }
 
-  /* Subtle animated conic border on hover */
+  /* Refined hover: lift + brighter hairline border, no neon. */
   .hover-glow {
     @apply transition-all duration-300;
   }
   .hover-glow:hover {
-    @apply border-primary/40 shadow-glow -translate-y-1;
+    @apply border-white/20 shadow-card -translate-y-1;
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium uppercase tracking-widest text-muted;
+    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-subtle;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-6 bg-white/25;
   }
 
   .link-underline {
-    @apply relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-primary after:transition-all after:duration-300 hover:after:w-full;
+    @apply relative after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-white/60 after:transition-all after:duration-300 hover:after:w-full;
   }
 }
 

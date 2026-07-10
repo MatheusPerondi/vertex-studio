@@ -15,25 +15,27 @@ export default {
     },
     extend: {
       colors: {
-        background: '#050816',
-        surface: '#0F172A',
-        card: '#0F172A',
+        // Neutral graphite system — near-black, no blue cast.
+        background: '#0A0A0B',
+        surface: '#141416',
+        card: '#141416',
+        elevated: '#1C1C1F',
+        // The single restrained accent ("1 detalhe"), used sparingly.
         primary: {
-          DEFAULT: '#3B82F6',
-          50: '#eff6ff',
-          400: '#60a5fa',
-          500: '#3B82F6',
-          600: '#2563eb',
-          700: '#1d4ed8',
+          DEFAULT: '#7C93C8',
+          400: '#93A7D4',
+          500: '#7C93C8',
+          600: '#63799F',
+          700: '#4E617F',
         },
         secondary: {
-          DEFAULT: '#8B5CF6',
-          400: '#a78bfa',
-          500: '#8B5CF6',
-          600: '#7c3aed',
+          DEFAULT: '#93A7D4',
+          400: '#A9BADF',
+          500: '#93A7D4',
+          600: '#7C93C8',
         },
-        muted: '#94a3b8',
-        subtle: '#64748b',
+        muted: '#A1A1AA',
+        subtle: '#71717A',
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
@@ -47,16 +49,18 @@ export default {
         content: '1200px',
       },
       backgroundImage: {
+        // Neutral, whisper-subtle — no colored neon.
         'grid-glow':
-          'radial-gradient(60% 60% at 50% 0%, rgba(59,130,246,0.18) 0%, rgba(139,92,246,0.06) 40%, transparent 70%)',
-        'brand-gradient': 'linear-gradient(135deg, #3B82F6 0%, #8B5CF6 100%)',
+          'radial-gradient(60% 50% at 50% 0%, rgba(255,255,255,0.045) 0%, transparent 70%)',
+        'brand-gradient': 'linear-gradient(180deg, #7C93C8 0%, #63799F 100%)',
         'card-glow':
-          'radial-gradient(120% 120% at 0% 0%, rgba(59,130,246,0.10) 0%, transparent 45%)',
+          'radial-gradient(120% 120% at 0% 0%, rgba(255,255,255,0.035) 0%, transparent 45%)',
       },
       boxShadow: {
-        glow: '0 0 0 1px rgba(59,130,246,0.15), 0 20px 60px -20px rgba(59,130,246,0.35)',
-        'glow-secondary': '0 20px 60px -20px rgba(139,92,246,0.4)',
-        card: '0 1px 0 0 rgba(255,255,255,0.04) inset, 0 20px 50px -30px rgba(0,0,0,0.8)',
+        // Depth from shadow, not glow.
+        glow: '0 1px 0 0 rgba(255,255,255,0.04) inset, 0 24px 60px -28px rgba(0,0,0,0.85)',
+        'glow-secondary': '0 24px 60px -28px rgba(0,0,0,0.85)',
+        card: '0 1px 0 0 rgba(255,255,255,0.04) inset, 0 20px 50px -32px rgba(0,0,0,0.85)',
       },
       keyframes: {
         'fade-up': {

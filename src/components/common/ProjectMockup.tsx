@@ -168,14 +168,10 @@ function MockContent({
       <div className="flex h-full flex-col justify-center gap-4 p-6">
         <div className="grid grid-cols-3 gap-3">
           {[0, 1, 2].map((i) => (
-            <div key={i} className="flex flex-col gap-1.5">
-              <span
-                className="text-lg font-extrabold"
-                style={{ color: accent }}
-              >
-                {['98%', '3x', '24h'][i]}
-              </span>
-              <Bar w="70%" o={0.4} />
+            <div key={i} className="flex flex-col gap-2 rounded-lg bg-white/[0.04] p-3">
+              <span className="h-4 w-4 rounded" style={{ background: gradient, opacity: 0.85 }} />
+              <Bar w="80%" o={0.5} />
+              <Bar w="55%" o={0.3} />
             </div>
           ))}
         </div>
@@ -184,7 +180,11 @@ function MockContent({
             <span
               key={i}
               className="flex-1 rounded-t"
-              style={{ height: `${h}%`, background: gradient, opacity: 0.75 }}
+              style={{
+                height: `${h}%`,
+                background: i === 5 ? gradient : 'rgba(255,255,255,0.12)',
+                opacity: i === 5 ? 0.85 : 1,
+              }}
             />
           ))}
         </div>

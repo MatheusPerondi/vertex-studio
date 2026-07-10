@@ -19,25 +19,18 @@ export function LoadingScreen() {
         transition={{ duration: 0.5 }}
         className="relative flex flex-col items-center gap-6"
       >
-        <div className="relative flex h-16 w-16 items-center justify-center">
-          <span className="absolute h-full w-full animate-spin-slow rounded-2xl bg-brand-gradient opacity-40 blur-md" />
-          <svg viewBox="0 0 64 64" className="relative h-12 w-12">
-            <defs>
-              <linearGradient id="load" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0" stopColor="#3B82F6" />
-                <stop offset="1" stopColor="#8B5CF6" />
-              </linearGradient>
-            </defs>
+        <div className="relative flex h-14 w-14 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03]">
+          <svg viewBox="0 0 64 64" className="relative h-8 w-8">
             <motion.path
               d="M18 16 L32 46 L46 16"
               fill="none"
-              stroke="url(#load)"
+              stroke="#FAFAFA"
               strokeWidth="6"
               strokeLinecap="round"
               strokeLinejoin="round"
               initial={{ pathLength: 0 }}
               animate={{ pathLength: 1 }}
-              transition={{ duration: 1, ease: 'easeInOut' }}
+              transition={{ duration: 0.9, ease: 'easeInOut' }}
             />
           </svg>
         </div>

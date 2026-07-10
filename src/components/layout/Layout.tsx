@@ -13,8 +13,7 @@ export function Layout() {
     <div className="relative flex min-h-screen flex-col overflow-x-clip">
       {/* Ambient background */}
       <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 bg-noise">
-        <div className="absolute left-1/2 top-0 h-[600px] w-[900px] -translate-x-1/2 rounded-full bg-primary/10 blur-[140px]" />
-        <div className="absolute bottom-0 right-0 h-[500px] w-[500px] rounded-full bg-secondary/10 blur-[140px]" />
+        <div className="absolute left-1/2 top-0 h-[500px] w-[800px] -translate-x-1/2 rounded-full bg-white/[0.025] blur-[160px]" />
       </div>
 
       <ScrollToTop />

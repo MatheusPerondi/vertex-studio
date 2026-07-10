@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, Sparkles, Star } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
 import { ROUTES } from '@/lib/constants';
 
@@ -21,7 +21,6 @@ export function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <Sparkles className="h-3.5 w-3.5 text-primary" />
               {t('hero.badge')}
             </motion.span>
 
@@ -101,36 +100,8 @@ function HeroMockup() {
 
   return (
     <div className="relative mx-auto w-full max-w-lg">
-      {/* Floating accent cards */}
-      <motion.div
-        className="absolute -left-6 top-16 z-20 hidden rounded-2xl border border-white/10 bg-surface/80 p-3 shadow-glow backdrop-blur-xl sm:block"
-        animate={{ y: [0, -10, 0] }}
-        transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-      >
-        <div className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand-gradient">
-            <Star className="h-4 w-4 text-white" />
-          </div>
-          <div className="flex flex-col">
-            <span className="text-xs text-subtle">{t('hero.mock_metric_1')}</span>
-            <span className="text-sm font-bold text-white">+12,4%</span>
-          </div>
-        </div>
-      </motion.div>
-
-      <motion.div
-        className="absolute -right-5 bottom-20 z-20 hidden rounded-2xl border border-white/10 bg-surface/80 p-3 shadow-glow-secondary backdrop-blur-xl sm:block"
-        animate={{ y: [0, 10, 0] }}
-        transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
-      >
-        <div className="flex flex-col">
-          <span className="text-xs text-subtle">{t('hero.mock_metric_2')}</span>
-          <span className="text-sm font-bold text-white">0.7s</span>
-        </div>
-      </motion.div>
-
       {/* Browser window */}
-      <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#0b1220] shadow-card">
+      <div className="relative overflow-hidden rounded-xl border border-white/[0.08] bg-[#0e0e10] shadow-card">
         <div className="flex items-center gap-1.5 border-b border-white/10 bg-white/[0.03] px-4 py-3">
           <span className="h-3 w-3 rounded-full bg-red-400/70" />
           <span className="h-3 w-3 rounded-full bg-yellow-400/70" />
@@ -143,17 +114,17 @@ function HeroMockup() {
         <div className="relative p-6 sm:p-8">
           <div aria-hidden className="absolute inset-0 bg-grid-glow opacity-70" />
           <div className="relative flex flex-col gap-5">
-            <span className="w-fit rounded-full bg-brand-gradient px-3 py-1 text-[10px] font-semibold text-white">
+            <span className="w-fit rounded-full border border-white/10 bg-white/5 px-3 py-1 text-[10px] font-medium uppercase tracking-wider text-muted">
               {t('hero.mock_badge')}
             </span>
-            <h3 className="font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl">
+            <h3 className="font-display text-2xl font-bold leading-tight text-white sm:text-3xl">
               {line1}
               <br />
-              <span className="heading-gradient">{line2}</span>
+              <span className="text-muted">{line2}</span>
             </h3>
             <p className="max-w-xs text-sm text-muted">{t('hero.mock_sub')}</p>
             <div className="flex items-center gap-3">
-              <span className="rounded-full bg-brand-gradient px-4 py-2.5 text-xs font-semibold text-white">
+              <span className="rounded-full bg-white px-4 py-2.5 text-xs font-semibold text-background">
                 {t('hero.mock_cta')}
               </span>
               <span className="h-2 w-16 rounded-full bg-white/10" />
