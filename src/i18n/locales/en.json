@@ -1,0 +1,260 @@
+{
+  "brand": { "name": "Vertex Studio", "tagline": "Landing Pages that turn visitors into customers." },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "services": "Services",
+    "process": "Process",
+    "about": "About",
+    "contact": "Contact",
+    "quote": "Get a Quote",
+    "menu": "Open menu",
+    "close": "Close menu"
+  },
+  "cta": {
+    "quote": "Get a Quote",
+    "viewProjects": "View Projects",
+    "startProject": "Start my project",
+    "talkWhatsapp": "Chat on WhatsApp",
+    "seeService": "See details",
+    "seeAllProjects": "See all projects",
+    "backToProjects": "Back to projects"
+  },
+  "loading": { "text": "Loading experience" },
+  "hero": {
+    "badge": "High-conversion Landing Page agency",
+    "title_1": "Websites that don't just impress,",
+    "title_2": "they sell.",
+    "subtitle": "We build premium Landing Pages and business websites that are fast and optimized for conversion. Every pixel is designed to turn your website visitors into paying customers.",
+    "stat_delivery": "Fast delivery",
+    "stat_delivery_v": "7 to 15 days",
+    "stat_perf": "Performance",
+    "stat_perf_v": "90+ Lighthouse",
+    "stat_focus": "Full focus",
+    "stat_focus_v": "Conversion",
+    "mock_url": "your-company.com",
+    "mock_badge": "Conversion optimized",
+    "mock_headline": "More customers.\nLess effort.",
+    "mock_sub": "A page built to sell while you focus on running your business.",
+    "mock_cta": "Get a quote",
+    "mock_metric_1": "Conversion rate",
+    "mock_metric_2": "Load time"
+  },
+  "trust": {
+    "title": "Built with the stack the biggest companies use",
+    "items": {
+      "premium": "Premium design",
+      "performance": "High performance",
+      "seo": "Optimized for Google",
+      "responsive": "100% responsive",
+      "support": "Direct support"
+    }
+  },
+  "benefits": {
+    "eyebrow": "Why Vertex",
+    "title": "Everything a website needs to actually sell",
+    "subtitle": "We don't just deliver a pretty site. We deliver a digital asset that works for your business every single day.",
+    "items": {
+      "design": { "title": "Premium Design", "desc": "Bespoke layouts with international-grade aesthetics that position your brand above the competition." },
+      "seo": { "title": "SEO at the core", "desc": "Structure, semantics and speed built for Google from day one, so you get found." },
+      "performance": { "title": "High Performance", "desc": "Instant loading. Every second saved increases your sales and visitor satisfaction." },
+      "responsive": { "title": "Truly responsive", "desc": "Flawless on mobile, tablet and desktop. Most of your customers browse on their phones — and we know it." },
+      "whatsapp": { "title": "WhatsApp Integration", "desc": "Buttons and forms that take the lead straight to your chat, with zero friction and no lost opportunities." },
+      "fast": { "title": "Fast Delivery", "desc": "Your project live in days, not months. Lean process, clear communication and deadlines we respect." },
+      "clean": { "title": "Clean Code", "desc": "Built with modern, organized technology, ready to grow alongside your business." },
+      "maintenance": { "title": "Easy Maintenance", "desc": "Close support and quick tweaks. Your page evolves with no headaches and no hidden costs." }
+    }
+  },
+  "process": {
+    "eyebrow": "How it works",
+    "title": "A clear process, from brief to launch",
+    "subtitle": "You follow every step. No surprises, no runaround — just a direct path to your website going live.",
+    "steps": {
+      "discovery": { "title": "Discovery", "desc": "We understand your business, your audience and the project goal. It all starts with the right questions." },
+      "planning": { "title": "Planning", "desc": "We define structure, sections and the page's conversion strategy before drawing a single pixel." },
+      "design": { "title": "Design", "desc": "We craft your page's visual identity with a focus on clarity, authority and desire to buy." },
+      "development": { "title": "Development", "desc": "We turn the design into a fast, responsive website optimized for Google." },
+      "revisions": { "title": "Revisions", "desc": "We refine the details with you until every element is exactly as it should be." },
+      "delivery": { "title": "Delivery", "desc": "We publish your website, set everything up, and you start receiving leads and sales." }
+    }
+  },
+  "services": {
+    "eyebrow": "Services",
+    "title": "Digital solutions for businesses that want to grow",
+    "subtitle": "From a first website to a full redesign, we take care of your entire digital presence.",
+    "priceFrom": "From",
+    "featured": "Most requested",
+    "includes": "What's included",
+    "items": {
+      "landing": {
+        "title": "Landing Page",
+        "short": "A single page focused on turning visitors into leads and sales.",
+        "desc": "The ultimate conversion tool. A single page, strategically built to guide the visitor toward one action: getting in touch with you.",
+        "f1": "Persuasive copywriting",
+        "f2": "High-conversion design",
+        "f3": "WhatsApp and form integration",
+        "f4": "SEO and performance optimized"
+      },
+      "institutional": {
+        "title": "Business Website",
+        "short": "Your brand's complete, professional digital presence.",
+        "desc": "Ideal for companies that need to present services, team and differentials with authority. Multiple pages, solid structure and credibility.",
+        "f1": "Up to 6 custom pages",
+        "f2": "Optional blog",
+        "f3": "SEO-ready structure",
+        "f4": "Easy-to-update panel"
+      },
+      "redesign": {
+        "title": "Website Redesign",
+        "short": "Turn a dated website into a modern sales machine.",
+        "desc": "Does your current site no longer reflect the size of your business? We rebuild it with a modern look, more speed and conversion focus.",
+        "f1": "Complete visual modernization",
+        "f2": "Content migration",
+        "f3": "Performance gains",
+        "f4": "Conversion improvement"
+      },
+      "seo": {
+        "title": "Basic SEO",
+        "short": "Get found by people searching for what you offer.",
+        "desc": "Technical and content optimization so your site shows up on Google and attracts qualified organic traffic.",
+        "f1": "Technical on-page optimization",
+        "f2": "Meta tags and structured data",
+        "f3": "Speed optimization",
+        "f4": "Sitemap and indexing"
+      },
+      "hosting": {
+        "title": "Hosting",
+        "short": "Your website fast, secure and always online.",
+        "desc": "We handle the infrastructure so you don't worry about anything technical. Speed, SSL certificate and stability guaranteed.",
+        "f1": "High-speed servers",
+        "f2": "SSL certificate included",
+        "f3": "Automatic backups",
+        "f4": "Continuous monitoring"
+      },
+      "maintenance": {
+        "title": "Maintenance",
+        "short": "Your website always updated, secure and evolving.",
+        "desc": "An ongoing support plan for updates, small changes and improvements, keeping your site always sharp.",
+        "f1": "Content updates",
+        "f2": "Fixes and tweaks",
+        "f3": "Priority support",
+        "f4": "Performance reports"
+      }
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Projects",
+    "title": "Projects that pair aesthetics with results",
+    "subtitle": "A selection of concepts crafted by Vertex Studio, each with its own identity and a focus on conversion.",
+    "all": "All",
+    "viewCase": "View project",
+    "objective": "Objective",
+    "problem": "The challenge",
+    "solution": "The solution",
+    "result": "Expected result",
+    "technologies": "Technologies",
+    "gallery": "Project gallery",
+    "processTitle": "The process behind it",
+    "nextProject": "Next project",
+    "ctaTitle": "Like what you see?",
+    "ctaSubtitle": "Your project could be next. Let's build something that sells for your business.",
+    "note": "Conceptual projects created to showcase our design and strategy standard."
+  },
+  "about": {
+    "eyebrow": "About Vertex Studio",
+    "title": "We're obsessed with results, not awards",
+    "lead": "Vertex Studio was born from a simple conviction: most websites are pretty, but they don't sell. We exist to change that.",
+    "p1": "We treat every project as our client's investment, not an expense. That's why every design, copy and structure decision has a single goal: generate contact, generate quotes, generate sales.",
+    "p2": "We combine international-grade design with cutting-edge technology and transparent communication. You always know what stage your project is at and why each choice was made.",
+    "valuesTitle": "What we believe",
+    "values": {
+      "clarity": { "title": "Clarity above all", "desc": "A confusing website doesn't sell. We guide the visitor clearly toward action." },
+      "quality": { "title": "Quality with no shortcuts", "desc": "Clean code, refined design and obsessive attention to detail." },
+      "honesty": { "title": "Radical honesty", "desc": "No empty promises. We say what's realistic and deliver what we agreed on." },
+      "partnership": { "title": "A real partnership", "desc": "We work with you, not just for you. Your success is ours." }
+    },
+    "philosophyTitle": "Our philosophy",
+    "philosophy": "We don't invent numbers, we don't promise miracles and we don't hide surprise prices. We'd rather earn your trust with excellent work and honest communication — and let the results speak."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's turn your website into a sales machine",
+    "subtitle": "Tell us about your project. We reply fast, with no obligation and a clear quote.",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "company": "Company",
+      "companyPlaceholder": "Your company name",
+      "phone": "Phone / WhatsApp",
+      "phonePlaceholder": "+1 (000) 000-0000",
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "service": "Service of interest",
+      "servicePlaceholder": "Select an option",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project, goals and timeline...",
+      "submit": "Send request",
+      "sending": "Sending...",
+      "success": "Message received! We'll get back to you shortly.",
+      "successHint": "Want to speed things up? Chat with us now on WhatsApp.",
+      "sendAnother": "Send another message",
+      "orWhatsapp": "or chat directly on WhatsApp"
+    },
+    "errors": {
+      "nameMin": "Please enter your name (min. 2 characters).",
+      "emailInvalid": "Please enter a valid email.",
+      "phoneMin": "Please enter a valid phone number.",
+      "messageMin": "Tell us a bit more about the project (min. 10 characters)."
+    },
+    "info": {
+      "title": "Talk to us directly",
+      "responseTitle": "Fast response",
+      "responseDesc": "We usually reply within a few hours on business days.",
+      "whatsappTitle": "WhatsApp",
+      "whatsappDesc": "The fastest way to ask questions and get started.",
+      "emailTitle": "Email",
+      "quoteTitle": "No-obligation quote",
+      "quoteDesc": "You receive a clear proposal, with defined scope and timeline."
+    }
+  },
+  "faq": {
+    "eyebrow": "Frequently asked questions",
+    "title": "Everything you need to know",
+    "items": {
+      "q1": { "q": "How long does it take to build the website?", "a": "A Landing Page is usually ready within 7 to 15 business days. Business websites may take a bit longer, depending on the number of pages. We define the exact timeline at the start of the project." },
+      "q2": { "q": "How does payment work?", "a": "We work with a deposit to kick off the project and the remainder on delivery. We also offer flexible terms, agreed transparently before we begin." },
+      "q3": { "q": "Do you handle the copy and images?", "a": "Yes. We write all the copy with a conversion focus and select high-quality images. If you already have brand materials, we integrate them into the project." },
+      "q4": { "q": "Will the website show up on Google?", "a": "We deliver the website with technical SEO best practices applied. For accelerated ranking, we also offer our dedicated SEO service." },
+      "q5": { "q": "Do I get support after delivery?", "a": "Yes. We offer maintenance and hosting plans to keep your website fast, secure and always up to date." }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Let's start",
+    "title": "Ready for a website that works for you?",
+    "subtitle": "Request a no-obligation quote. In just a few minutes you take the first step toward a digital presence that generates customers.",
+    "primary": "Get a Quote",
+    "secondary": "View Projects"
+  },
+  "footer": {
+    "tagline": "Premium Landing Pages and websites, built to convert visitors into customers.",
+    "navTitle": "Navigation",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved.",
+    "madeWith": "Made with strategy and obsession for detail.",
+    "cta": "Get a Quote"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "subtitle": "The page you're looking for doesn't exist or has been moved.",
+    "back": "Back to home"
+  },
+  "seo": {
+    "home": { "title": "Vertex Studio — Landing Pages that turn visitors into customers", "desc": "Premium Landing Page and website agency. Top-tier design, performance and SEO to turn visitors into customers." },
+    "projects": { "title": "Projects — Vertex Studio", "desc": "Explore conceptual projects crafted by Vertex Studio, with premium design and a full focus on conversion." },
+    "services": { "title": "Services — Vertex Studio", "desc": "Landing Pages, Business Websites, Redesign, SEO, Hosting and Maintenance. Digital solutions for businesses that want to grow." },
+    "process": { "title": "Process — Vertex Studio", "desc": "A clear and transparent process, from brief to the launch of your website." },
+    "about": { "title": "About — Vertex Studio", "desc": "We're an agency obsessed with results. Discover our philosophy and values." },
+    "contact": { "title": "Contact — Vertex Studio", "desc": "Request a no-obligation quote and turn your website into a sales machine." }
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "brand": { "name": "Vertex Studio", "tagline": "Landing Pages que transformam visitantes em clientes." },
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "services": "Serviços",
+    "process": "Processo",
+    "about": "Sobre",
+    "contact": "Contato",
+    "quote": "Solicitar Orçamento",
+    "menu": "Abrir menu",
+    "close": "Fechar menu"
+  },
+  "cta": {
+    "quote": "Solicitar Orçamento",
+    "viewProjects": "Ver Projetos",
+    "startProject": "Começar meu projeto",
+    "talkWhatsapp": "Falar no WhatsApp",
+    "seeService": "Ver detalhes",
+    "seeAllProjects": "Ver todos os projetos",
+    "backToProjects": "Voltar aos projetos"
+  },
+  "loading": { "text": "Carregando experiência" },
+  "hero": {
+    "badge": "Agência de Landing Pages de alta conversão",
+    "title_1": "Sites que não apenas impressionam,",
+    "title_2": "eles vendem.",
+    "subtitle": "Criamos Landing Pages e Sites Institucionais premium, rápidos e otimizados para conversão. Cada pixel é pensado para transformar o visitante do seu site em um cliente pagante.",
+    "stat_delivery": "Entrega ágil",
+    "stat_delivery_v": "7 a 15 dias",
+    "stat_perf": "Performance",
+    "stat_perf_v": "90+ no Lighthouse",
+    "stat_focus": "Foco total",
+    "stat_focus_v": "Conversão",
+    "mock_url": "sua-empresa.com.br",
+    "mock_badge": "Conversão otimizada",
+    "mock_headline": "Mais clientes.\nMenos esforço.",
+    "mock_sub": "Uma página feita para vender enquanto você cuida do seu negócio.",
+    "mock_cta": "Quero um orçamento",
+    "mock_metric_1": "Taxa de conversão",
+    "mock_metric_2": "Tempo de carregamento"
+  },
+  "trust": {
+    "title": "Construído com a stack que as maiores empresas usam",
+    "items": {
+      "premium": "Design premium",
+      "performance": "Alta performance",
+      "seo": "Otimizado para Google",
+      "responsive": "100% responsivo",
+      "support": "Suporte direto"
+    }
+  },
+  "benefits": {
+    "eyebrow": "Por que a Vertex",
+    "title": "Tudo o que um site precisa para vender de verdade",
+    "subtitle": "Não entregamos apenas um site bonito. Entregamos um ativo digital que trabalha pela sua empresa todos os dias.",
+    "items": {
+      "design": { "title": "Design Premium", "desc": "Layouts sob medida com estética de nível internacional que posicionam a sua marca acima da concorrência." },
+      "seo": { "title": "SEO na base", "desc": "Estrutura, semântica e velocidade prontas para o Google desde o primeiro dia, para você ser encontrado." },
+      "performance": { "title": "Alta Performance", "desc": "Carregamento instantâneo. Cada segundo a menos aumenta suas vendas e a satisfação do visitante." },
+      "responsive": { "title": "Responsivo de verdade", "desc": "Perfeito no celular, tablet e desktop. A maioria dos seus clientes acessa pelo celular — e nós sabemos disso." },
+      "whatsapp": { "title": "Integração WhatsApp", "desc": "Botões e formulários que levam o lead direto para a sua conversa, sem fricção e sem perder oportunidades." },
+      "fast": { "title": "Entrega Rápida", "desc": "Seu projeto no ar em dias, não meses. Processo enxuto, comunicação clara e prazos que respeitamos." },
+      "clean": { "title": "Código Limpo", "desc": "Construído com tecnologia moderna e organizada, pronto para crescer junto com o seu negócio." },
+      "maintenance": { "title": "Fácil Manutenção", "desc": "Suporte próximo e ajustes ágeis. Sua página evolui sem dor de cabeça e sem custos escondidos." }
+    }
+  },
+  "process": {
+    "eyebrow": "Como funciona",
+    "title": "Um processo claro, do briefing ao lançamento",
+    "subtitle": "Você acompanha cada etapa. Sem surpresas, sem enrolação — apenas um caminho direto até o seu site no ar.",
+    "steps": {
+      "discovery": { "title": "Descoberta", "desc": "Entendemos o seu negócio, o seu público e o objetivo do projeto. Tudo começa com as perguntas certas." },
+      "planning": { "title": "Planejamento", "desc": "Definimos estrutura, seções e a estratégia de conversão da página antes de desenhar o primeiro pixel." },
+      "design": { "title": "Design", "desc": "Criamos a identidade visual da sua página com foco em clareza, autoridade e desejo de compra." },
+      "development": { "title": "Desenvolvimento", "desc": "Transformamos o design em um site rápido, responsivo e otimizado para o Google." },
+      "revisions": { "title": "Revisões", "desc": "Ajustamos os detalhes junto com você até que cada elemento esteja exatamente como deve estar." },
+      "delivery": { "title": "Entrega", "desc": "Publicamos o seu site, configuramos tudo e você começa a receber contatos e vendas." }
+    }
+  },
+  "services": {
+    "eyebrow": "Serviços",
+    "title": "Soluções digitais para empresas que querem crescer",
+    "subtitle": "Do primeiro site ao redesign completo, cuidamos de toda a presença digital da sua empresa.",
+    "priceFrom": "A partir de",
+    "featured": "Mais procurado",
+    "includes": "O que está incluso",
+    "items": {
+      "landing": {
+        "title": "Landing Page",
+        "short": "Uma página focada em transformar visitantes em leads e vendas.",
+        "desc": "A ferramenta de conversão definitiva. Uma página única, estrategicamente construída para guiar o visitante a uma única ação: entrar em contato com você.",
+        "f1": "Copywriting persuasivo",
+        "f2": "Design de alta conversão",
+        "f3": "Integração com WhatsApp e formulários",
+        "f4": "SEO e performance otimizados"
+      },
+      "institutional": {
+        "title": "Site Institucional",
+        "short": "A presença digital completa e profissional da sua marca.",
+        "desc": "Ideal para empresas que precisam apresentar serviços, equipe e diferenciais com autoridade. Múltiplas páginas, estrutura sólida e credibilidade.",
+        "f1": "Até 6 páginas personalizadas",
+        "f2": "Blog opcional",
+        "f3": "Estrutura pronta para SEO",
+        "f4": "Painel de fácil atualização"
+      },
+      "redesign": {
+        "title": "Redesign de Site",
+        "short": "Transforme um site datado em uma máquina moderna de vendas.",
+        "desc": "Seu site atual não representa mais o tamanho do seu negócio? Reconstruímos com visual moderno, mais velocidade e foco em conversão.",
+        "f1": "Modernização visual completa",
+        "f2": "Migração de conteúdo",
+        "f3": "Ganho de performance",
+        "f4": "Melhoria de conversão"
+      },
+      "seo": {
+        "title": "SEO Básico",
+        "short": "Seja encontrado por quem está procurando o que você oferece.",
+        "desc": "Otimização técnica e de conteúdo para o seu site aparecer no Google e atrair tráfego qualificado de forma orgânica.",
+        "f1": "Otimização técnica on-page",
+        "f2": "Meta tags e dados estruturados",
+        "f3": "Otimização de velocidade",
+        "f4": "Sitemap e indexação"
+      },
+      "hosting": {
+        "title": "Hospedagem",
+        "short": "Seu site rápido, seguro e sempre no ar.",
+        "desc": "Cuidamos da infraestrutura para você não se preocupar com nada técnico. Velocidade, certificado SSL e estabilidade garantidos.",
+        "f1": "Servidores de alta velocidade",
+        "f2": "Certificado SSL incluso",
+        "f3": "Backups automáticos",
+        "f4": "Monitoramento contínuo"
+      },
+      "maintenance": {
+        "title": "Manutenção",
+        "short": "Seu site sempre atualizado, seguro e evoluindo.",
+        "desc": "Plano de suporte contínuo para atualizações, pequenas alterações e melhorias, mantendo seu site sempre no ponto.",
+        "f1": "Atualizações de conteúdo",
+        "f2": "Correções e ajustes",
+        "f3": "Suporte prioritário",
+        "f4": "Relatórios de desempenho"
+      }
+    }
+  },
+  "portfolio": {
+    "eyebrow": "Projetos",
+    "title": "Projetos que unem estética e resultado",
+    "subtitle": "Uma seleção de conceitos criados pela Vertex Studio, cada um com identidade própria e foco em conversão.",
+    "all": "Todos",
+    "viewCase": "Ver projeto",
+    "objective": "Objetivo",
+    "problem": "O desafio",
+    "solution": "A solução",
+    "result": "Resultado esperado",
+    "technologies": "Tecnologias",
+    "gallery": "Galeria do projeto",
+    "processTitle": "O processo por trás",
+    "nextProject": "Próximo projeto",
+    "ctaTitle": "Gostou do que viu?",
+    "ctaSubtitle": "Seu projeto pode ser o próximo. Vamos criar algo que vende para a sua empresa.",
+    "note": "Projetos conceituais criados para demonstrar nosso padrão de design e estratégia."
+  },
+  "about": {
+    "eyebrow": "Sobre a Vertex Studio",
+    "title": "Somos obcecados por resultado, não por prêmios",
+    "lead": "A Vertex Studio nasceu de uma convicção simples: a maioria dos sites é bonita, mas não vende. Nós existimos para mudar isso.",
+    "p1": "Tratamos cada projeto como um investimento do nosso cliente, e não como uma despesa. Por isso, cada decisão de design, texto e estrutura tem um único objetivo: gerar contato, gerar orçamento, gerar venda.",
+    "p2": "Combinamos design de nível internacional com tecnologia de ponta e uma comunicação transparente. Você sempre sabe em que etapa o seu projeto está e por que cada escolha foi feita.",
+    "valuesTitle": "No que acreditamos",
+    "values": {
+      "clarity": { "title": "Clareza acima de tudo", "desc": "Um site confuso não vende. Guiamos o visitante com clareza até a ação." },
+      "quality": { "title": "Qualidade sem atalhos", "desc": "Código limpo, design refinado e atenção obsessiva aos detalhes." },
+      "honesty": { "title": "Honestidade radical", "desc": "Sem promessas vazias. Falamos o que é realista e entregamos o combinado." },
+      "partnership": { "title": "Parceria de verdade", "desc": "Trabalhamos junto com você, não apenas para você. Seu sucesso é o nosso." }
+    },
+    "philosophyTitle": "Nossa filosofia",
+    "philosophy": "Não inventamos números, não prometemos milagres e não escondemos preços surpresa. Preferimos conquistar sua confiança com trabalho excelente e comunicação honesta — e deixar o resultado falar."
+  },
+  "contact": {
+    "eyebrow": "Contato",
+    "title": "Vamos transformar seu site em uma máquina de vendas",
+    "subtitle": "Conte sobre o seu projeto. Respondemos rápido, sem compromisso e com um orçamento claro.",
+    "form": {
+      "name": "Nome",
+      "namePlaceholder": "Seu nome completo",
+      "company": "Empresa",
+      "companyPlaceholder": "Nome da sua empresa",
+      "phone": "Telefone / WhatsApp",
+      "phonePlaceholder": "(00) 00000-0000",
+      "email": "E-mail",
+      "emailPlaceholder": "voce@empresa.com.br",
+      "service": "Serviço de interesse",
+      "servicePlaceholder": "Selecione uma opção",
+      "message": "Mensagem",
+      "messagePlaceholder": "Conte sobre o seu projeto, objetivos e prazos...",
+      "submit": "Enviar solicitação",
+      "sending": "Enviando...",
+      "success": "Mensagem recebida! Vamos te responder em breve.",
+      "successHint": "Prefere agilizar? Fale com a gente agora no WhatsApp.",
+      "sendAnother": "Enviar outra mensagem",
+      "orWhatsapp": "ou fale direto no WhatsApp"
+    },
+    "errors": {
+      "nameMin": "Informe seu nome (mín. 2 caracteres).",
+      "emailInvalid": "Informe um e-mail válido.",
+      "phoneMin": "Informe um telefone válido.",
+      "messageMin": "Conte um pouco mais sobre o projeto (mín. 10 caracteres)."
+    },
+    "info": {
+      "title": "Fale direto com a gente",
+      "responseTitle": "Resposta rápida",
+      "responseDesc": "Normalmente respondemos em poucas horas em dias úteis.",
+      "whatsappTitle": "WhatsApp",
+      "whatsappDesc": "O jeito mais rápido de tirar dúvidas e começar.",
+      "emailTitle": "E-mail",
+      "quoteTitle": "Orçamento sem compromisso",
+      "quoteDesc": "Você recebe uma proposta clara, com escopo e prazo definidos."
+    }
+  },
+  "faq": {
+    "eyebrow": "Dúvidas frequentes",
+    "title": "Tudo o que você precisa saber",
+    "items": {
+      "q1": { "q": "Quanto tempo leva para o site ficar pronto?", "a": "Uma Landing Page fica pronta, em média, entre 7 e 15 dias úteis. Sites institucionais podem levar um pouco mais, dependendo do número de páginas. Definimos o prazo exato no início do projeto." },
+      "q2": { "q": "Como funciona o pagamento?", "a": "Trabalhamos com uma entrada para iniciar o projeto e o restante na entrega. Também oferecemos condições flexíveis, combinadas de forma transparente antes de começar." },
+      "q3": { "q": "Vocês cuidam do texto e das imagens?", "a": "Sim. Escrevemos toda a copy com foco em conversão e selecionamos imagens de alta qualidade. Se você já tiver materiais de marca, integramos ao projeto." },
+      "q4": { "q": "O site vai aparecer no Google?", "a": "Entregamos o site com as boas práticas de SEO técnico aplicadas. Para ranqueamento acelerado, oferecemos também nosso serviço de SEO dedicado." },
+      "q5": { "q": "E depois da entrega, tenho suporte?", "a": "Sim. Oferecemos planos de manutenção e hospedagem para manter seu site rápido, seguro e sempre atualizado." }
+    }
+  },
+  "finalCta": {
+    "eyebrow": "Vamos começar",
+    "title": "Pronto para ter um site que trabalha por você?",
+    "subtitle": "Solicite um orçamento sem compromisso. Em poucos minutos você dá o primeiro passo para uma presença digital que gera clientes.",
+    "primary": "Solicitar Orçamento",
+    "secondary": "Ver Projetos"
+  },
+  "footer": {
+    "tagline": "Landing Pages e sites premium, feitos para converter visitantes em clientes.",
+    "navTitle": "Navegação",
+    "servicesTitle": "Serviços",
+    "contactTitle": "Contato",
+    "rights": "Todos os direitos reservados.",
+    "madeWith": "Feito com estratégia e obsessão por detalhes.",
+    "cta": "Solicitar Orçamento"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "subtitle": "A página que você procura não existe ou foi movida.",
+    "back": "Voltar ao início"
+  },
+  "seo": {
+    "home": { "title": "Vertex Studio — Landing Pages que transformam visitantes em clientes", "desc": "Agência premium de Landing Pages e Sites Institucionais. Design de alto nível, performance e SEO para transformar visitantes em clientes." },
+    "projects": { "title": "Projetos — Vertex Studio", "desc": "Conheça projetos conceituais criados pela Vertex Studio, com design premium e foco total em conversão." },
+    "services": { "title": "Serviços — Vertex Studio", "desc": "Landing Pages, Sites Institucionais, Redesign, SEO, Hospedagem e Manutenção. Soluções digitais para empresas que querem crescer." },
+    "process": { "title": "Processo — Vertex Studio", "desc": "Um processo claro e transparente, do briefing ao lançamento do seu site." },
+    "about": { "title": "Sobre — Vertex Studio", "desc": "Somos uma agência obcecada por resultado. Conheça nossa filosofia e nossos valores." },
+    "contact": { "title": "Contato — Vertex Studio", "desc": "Solicite um orçamento sem compromisso e transforme seu site em uma máquina de vendas." }
+  }
+}

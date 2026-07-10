@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vertexstudio-br.vercel.app/sitemap.xml
