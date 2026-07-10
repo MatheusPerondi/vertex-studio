@@ -4,6 +4,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { Button } from '@/components/ui/Button';
 import { ROUTES, whatsappLink } from '@/lib/constants';
 import { useLang } from '@/hooks/useLang';
+import { trackWhatsApp } from '@/lib/analytics';
 
 export function FinalCTA() {
   const { t } = useTranslation();
@@ -36,6 +37,7 @@ export function FinalCTA() {
                 href={whatsappLink(lang)}
                 target="_blank"
                 rel="noopener noreferrer"
+                onClick={() => trackWhatsApp('final-cta')}
                 size="lg"
                 variant="secondary"
               >

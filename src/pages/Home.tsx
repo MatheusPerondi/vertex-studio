@@ -6,6 +6,7 @@ import { Hero } from '@/components/sections/Hero';
 import { TrustBar } from '@/components/sections/TrustBar';
 import { Benefits } from '@/components/sections/Benefits';
 import { ProcessTimeline } from '@/components/sections/ProcessTimeline';
+import { Commitments } from '@/components/sections/Commitments';
 import { ServicesSection } from '@/components/sections/ServicesSection';
 import { PortfolioGrid } from '@/components/sections/PortfolioGrid';
 import { FAQ } from '@/components/sections/FAQ';
@@ -61,6 +62,7 @@ export default function Home() {
       </Section>
 
       <ProcessTimeline />
+      <Commitments />
       <FAQ />
       <FinalCTA />
     </>

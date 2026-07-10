@@ -45,6 +45,7 @@ type ButtonAsAnchor = CommonProps & {
   to?: undefined;
   target?: string;
   rel?: string;
+  onClick?: React.MouseEventHandler<HTMLAnchorElement>;
 };
 
 type ButtonProps = ButtonAsButton | ButtonAsLink | ButtonAsAnchor;

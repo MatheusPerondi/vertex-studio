@@ -38,7 +38,8 @@
     "mock_sub": "Uma página feita para vender enquanto você cuida do seu negócio.",
     "mock_cta": "Quero um orçamento",
     "mock_metric_1": "Taxa de conversão",
-    "mock_metric_2": "Tempo de carregamento"
+    "mock_metric_2": "Tempo de carregamento",
+    "orWhatsapp": "ou fale agora no WhatsApp"
   },
   "trust": {
     "title": "Construído com a stack que as maiores empresas usam",
@@ -230,6 +231,19 @@
       "q3": { "q": "Vocês cuidam do texto e das imagens?", "a": "Sim. Escrevemos toda a copy com foco em conversão e selecionamos imagens de alta qualidade. Se você já tiver materiais de marca, integramos ao projeto." },
       "q4": { "q": "O site vai aparecer no Google?", "a": "Entregamos o site com as boas práticas de SEO técnico aplicadas. Para ranqueamento acelerado, oferecemos também nosso serviço de SEO dedicado." },
       "q5": { "q": "E depois da entrega, tenho suporte?", "a": "Sim. Oferecemos planos de manutenção e hospedagem para manter seu site rápido, seguro e sempre atualizado." }
+    }
+  },
+  "guarantees": {
+    "eyebrow": "Contrate sem medo",
+    "title": "Nossos compromissos com você",
+    "subtitle": "Confiar em uma agência é um passo importante. Por isso, deixamos tudo claro desde o começo — sem letra miúda.",
+    "items": {
+      "payment": { "title": "Pagamento seguro", "desc": "Uma entrada para começar e o restante só na entrega. Sem surpresas no fim." },
+      "revisions": { "title": "Revisões até aprovar", "desc": "Ajustamos os detalhes com você até o site ficar exatamente do seu jeito." },
+      "deadline": { "title": "Prazo que a gente cumpre", "desc": "Combinamos o prazo no início e respeitamos. O seu tempo vale." },
+      "direct": { "title": "Fale direto com quem faz", "desc": "Nada de call center. Você conversa direto com quem cria o seu site." },
+      "ownership": { "title": "O site é 100% seu", "desc": "Sem aluguel de site, sem amarras. O código e o domínio ficam com você." },
+      "transparency": { "title": "Transparência total", "desc": "Escopo, prazo e preço definidos por escrito antes de começar." }
     }
   },
   "finalCta": {

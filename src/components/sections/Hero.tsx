@@ -1,14 +1,17 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, MessageCircle } from 'lucide-react';
 import { Button } from '@/components/ui/Button';
-import { ROUTES } from '@/lib/constants';
+import { ROUTES, whatsappLink } from '@/lib/constants';
+import { useLang } from '@/hooks/useLang';
+import { trackWhatsApp } from '@/lib/analytics';
 
 export function Hero() {
   const { t } = useTranslation();
+  const { lang } = useLang();
 
   return (
-    <section className="relative overflow-hidden pt-16 sm:pt-24">
+    <section className="relative overflow-hidden pb-16 pt-16 sm:pb-24 sm:pt-24">
       <div aria-hidden className="pointer-events-none absolute inset-x-0 -top-20 h-[560px] bg-grid-glow" />
 
       <div className="container-px relative">
@@ -57,6 +60,20 @@ export function Hero() {
                 {t('cta.viewProjects')}
               </Button>
             </motion.div>
+
+            <motion.a
+              href={whatsappLink(lang)}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackWhatsApp('hero')}
+              className="group -mt-1 inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors hover:text-white"
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+            >
+              <MessageCircle className="h-4 w-4 text-[#25D366]" />
+              {t('hero.orWhatsapp')}
+            </motion.a>
 
             <motion.dl
               className="mt-4 grid w-full max-w-lg grid-cols-3 gap-4 border-t border-white/10 pt-6"

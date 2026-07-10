@@ -38,7 +38,8 @@
     "mock_sub": "A page built to sell while you focus on running your business.",
     "mock_cta": "Get a quote",
     "mock_metric_1": "Conversion rate",
-    "mock_metric_2": "Load time"
+    "mock_metric_2": "Load time",
+    "orWhatsapp": "or chat now on WhatsApp"
   },
   "trust": {
     "title": "Built with the stack the biggest companies use",
@@ -230,6 +231,19 @@
       "q3": { "q": "Do you handle the copy and images?", "a": "Yes. We write all the copy with a conversion focus and select high-quality images. If you already have brand materials, we integrate them into the project." },
       "q4": { "q": "Will the website show up on Google?", "a": "We deliver the website with technical SEO best practices applied. For accelerated ranking, we also offer our dedicated SEO service." },
       "q5": { "q": "Do I get support after delivery?", "a": "Yes. We offer maintenance and hosting plans to keep your website fast, secure and always up to date." }
+    }
+  },
+  "guarantees": {
+    "eyebrow": "Hire with confidence",
+    "title": "Our commitments to you",
+    "subtitle": "Trusting an agency is a big step. That's why we keep everything clear from the start — no fine print.",
+    "items": {
+      "payment": { "title": "Safe payment", "desc": "A deposit to start and the rest only on delivery. No surprises at the end." },
+      "revisions": { "title": "Revisions until approved", "desc": "We refine the details with you until the site is exactly your way." },
+      "deadline": { "title": "Deadlines we keep", "desc": "We agree on the timeline upfront and respect it. Your time matters." },
+      "direct": { "title": "Talk to who builds it", "desc": "No call center. You talk directly with whoever creates your website." },
+      "ownership": { "title": "The site is 100% yours", "desc": "No site rental, no strings. The code and domain stay with you." },
+      "transparency": { "title": "Full transparency", "desc": "Scope, timeline and price defined in writing before we begin." }
     }
   },
   "finalCta": {

@@ -7,6 +7,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Send, CheckCircle2, MessageCircle, Loader2, AlertTriangle } from 'lucide-react';
 import { SERVICES } from '@/data/services';
 import { whatsappLink, WEB3FORMS_KEY, isEmailDeliveryEnabled } from '@/lib/constants';
+import { trackLead } from '@/lib/analytics';
 import { useLang } from '@/hooks/useLang';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Button';
@@ -78,6 +79,7 @@ export function ContactForm() {
       await new Promise((r) => setTimeout(r, 700));
     }
 
+    trackLead(data.service || undefined);
     setSubmitted(true);
     reset();
   };

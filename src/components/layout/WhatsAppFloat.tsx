@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { whatsappLink } from '@/lib/constants';
 import { useLang } from '@/hooks/useLang';
+import { trackWhatsApp } from '@/lib/analytics';
 
 /** Floating WhatsApp button, always available for fast conversion. */
 export function WhatsAppFloat() {
@@ -13,6 +14,7 @@ export function WhatsAppFloat() {
       href={whatsappLink(lang)}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() => trackWhatsApp('float')}
       aria-label={t('cta.talkWhatsapp')}
       className="group fixed bottom-5 right-5 z-40 flex items-center gap-3 rounded-full bg-[#25D366] p-3.5 text-white shadow-[0_10px_40px_-10px_rgba(37,211,102,0.6)] sm:bottom-6 sm:right-6"
       initial={{ opacity: 0, scale: 0.6, y: 20 }}
