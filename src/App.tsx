@@ -13,6 +13,7 @@ const Services = lazy(() => import('@/pages/Services'));
 const Process = lazy(() => import('@/pages/Process'));
 const About = lazy(() => import('@/pages/About'));
 const Contact = lazy(() => import('@/pages/Contact'));
+const DemoLanding = lazy(() => import('@/pages/DemoLanding'));
 const NotFound = lazy(() => import('@/pages/NotFound'));
 
 export default function App() {
@@ -27,8 +28,11 @@ export default function App() {
     <>
       <AnimatePresence>{loading && <LoadingScreen />}</AnimatePresence>
 
-      <Suspense fallback={null}>
+      <Suspense fallback={<div className="min-h-screen" aria-hidden />}>
         <Routes>
+          {/* Standalone demo landing pages — no Vertex chrome. */}
+          <Route path="/demos/:slug" element={<DemoLanding />} />
+
           <Route element={<Layout />}>
             <Route path={ROUTES.home} element={<Home />} />
             <Route path={ROUTES.projects} element={<Projects />} />

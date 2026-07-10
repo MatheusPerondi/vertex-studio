@@ -350,6 +350,60 @@ export const PROJECTS: Project[] = [
   },
 ];
 
+/** Build an optimized Unsplash CDN URL. */
+export function unsplash(id: string, w = 900, h?: number): string {
+  const size = h ? `&w=${w}&h=${h}` : `&w=${w}`;
+  return `https://images.unsplash.com/${id}?auto=format&fit=crop&q=80${size}`;
+}
+
+/** Verified, topical photos per project (hero + gallery). */
+export const PROJECT_IMAGES: Record<string, { hero: string; gallery: string[] }> = {
+  'lumina-estetica': {
+    hero: 'photo-1570172619644-dfd03ed5d881',
+    gallery: ['photo-1616394584738-fc6e612e71b9', 'photo-1512290923902-8a9f81dc236c', 'photo-1487412947147-5cebf100ffc2'],
+  },
+  'odonto-prime': {
+    hero: 'photo-1588776814546-1ffcf47267a5',
+    gallery: ['photo-1629909613654-28e377c37b09', 'photo-1512290923902-8a9f81dc236c'],
+  },
+  'atlas-advocacia': {
+    hero: 'photo-1589829545856-d10d557cf95f',
+    gallery: ['photo-1521737604893-d14cc237f11d', 'photo-1450101499163-c8848c66ca85', 'photo-1497366216548-37526070297c'],
+  },
+  'solartech-energia': {
+    hero: 'photo-1509391366360-2e959784a276',
+    gallery: ['photo-1605980776566-0486c3ac7617', 'photo-1454165804606-c3d57bc86b40'],
+  },
+  'pulse-fitness': {
+    hero: 'photo-1534438327276-14e5300c3a48',
+    gallery: ['photo-1571019614242-c5c5dee9f50b', 'photo-1454165804606-c3d57bc86b40'],
+  },
+  'bella-beauty': {
+    hero: 'photo-1560066984-138dadb4c035',
+    gallery: ['photo-1522337660859-02fbefca4702', 'photo-1552693673-1bf958298935'],
+  },
+  'prime-engenharia': {
+    hero: 'photo-1541888946425-d81bb19240f5',
+    gallery: ['photo-1503387762-592deb58ef4e', 'photo-1497366216548-37526070297c'],
+  },
+  'vision-consultoria': {
+    hero: 'photo-1600880292089-90a7e086ee0c',
+    gallery: ['photo-1552664730-d307ca884978', 'photo-1454165804606-c3d57bc86b40'],
+  },
+  'urban-arquitetura': {
+    hero: 'photo-1600585154340-be6161a56a0c',
+    gallery: ['photo-1487958449943-2429e8be8625', 'photo-1503387762-592deb58ef4e'],
+  },
+  'elite-imoveis': {
+    hero: 'photo-1560518883-ce09059eeffa',
+    gallery: ['photo-1600596542815-ffad4c1539a9', 'photo-1600585154340-be6161a56a0c'],
+  },
+};
+
+export function getProjectImages(slug: string) {
+  return PROJECT_IMAGES[slug] ?? { hero: '', gallery: [] };
+}
+
 export function getProject(slug: string): Project | undefined {
   return PROJECTS.find((p) => p.slug === slug);
 }

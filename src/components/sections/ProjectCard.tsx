@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Play } from 'lucide-react';
 import type { Project } from '@/data/projects';
 import { ROUTES } from '@/lib/constants';
 import { useLang } from '@/hooks/useLang';
-import { ProjectMockup } from '@/components/common/ProjectMockup';
+import { hasDemo } from '@/data/demos';
+import { ProjectCover } from '@/components/common/ProjectCover';
 
 export function ProjectCard({ project }: { project: Project }) {
   const { t } = useTranslation();
@@ -16,8 +17,14 @@ export function ProjectCard({ project }: { project: Project }) {
       className="group card-surface relative flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/30 hover:shadow-glow"
     >
       <div className="relative overflow-hidden p-4 pb-0">
+        {hasDemo(project.slug) && (
+          <span className="absolute right-6 top-6 z-10 inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-background/80 px-2.5 py-1 text-[10px] font-semibold text-white backdrop-blur-md">
+            <Play className="h-3 w-3 fill-current" />
+            {t('portfolio.liveDemoBadge')}
+          </span>
+        )}
         <div className="transition-transform duration-500 group-hover:scale-[1.02]">
-          <ProjectMockup project={project} variant={project.gallery[0]} browser />
+          <ProjectCover project={project} />
         </div>
       </div>
 

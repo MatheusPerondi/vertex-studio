@@ -1,15 +1,16 @@
 import { useParams, Navigate, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, Target, AlertCircle, Lightbulb, TrendingUp } from 'lucide-react';
-import { getProject, getAdjacentProject } from '@/data/projects';
+import { ArrowLeft, ArrowRight, Target, AlertCircle, Lightbulb, TrendingUp, ExternalLink } from 'lucide-react';
+import { getProject, getAdjacentProject, getProjectImages, unsplash } from '@/data/projects';
+import { hasDemo } from '@/data/demos';
 import { useLang } from '@/hooks/useLang';
 import { ROUTES, SITE } from '@/lib/constants';
 import { SEO } from '@/components/common/SEO';
 import { Section } from '@/components/ui/Section';
 import { Reveal } from '@/components/ui/Reveal';
 import { Button } from '@/components/ui/Button';
-import { ProjectMockup } from '@/components/common/ProjectMockup';
+import { ProjectCover } from '@/components/common/ProjectCover';
 
 export default function ProjectDetail() {
   const { slug } = useParams<{ slug: string }>();
@@ -79,6 +80,20 @@ export default function ProjectDetail() {
                   </span>
                 ))}
               </div>
+
+              {hasDemo(project.slug) && (
+                <div className="flex flex-col gap-2 pt-3">
+                  <Button
+                    href={`/demos/${project.slug}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <ExternalLink className="h-4 w-4" />
+                    {t('portfolio.liveDemo')}
+                  </Button>
+                  <span className="text-xs text-subtle">{t('portfolio.demoHint')}</span>
+                </div>
+              )}
             </div>
 
             <motion.div
@@ -86,7 +101,7 @@ export default function ProjectDetail() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
             >
-              <ProjectMockup project={project} variant="hero" className="shadow-glow" />
+              <ProjectCover project={project} priority />
             </motion.div>
           </div>
         </div>
@@ -143,9 +158,20 @@ export default function ProjectDetail() {
           </h2>
         </Reveal>
         <div className="mt-10 grid gap-5 sm:grid-cols-2">
-          {project.gallery.map((variant, i) => (
-            <Reveal key={variant + i} delay={(i % 2) * 0.08}>
-              <ProjectMockup project={project} variant={variant} browser={i % 2 === 0} />
+          {getProjectImages(project.slug).gallery.map((id, i) => (
+            <Reveal key={id + i} delay={(i % 2) * 0.08}>
+              <div
+                className="overflow-hidden rounded-xl border border-white/[0.08] shadow-card"
+                style={{ aspectRatio: '4 / 3' }}
+              >
+                <img
+                  src={unsplash(id, 800)}
+                  alt={`${project.name} — ${i + 1}`}
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
             </Reveal>
           ))}
         </div>
