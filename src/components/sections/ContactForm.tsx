@@ -4,9 +4,9 @@ import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
 import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Send, CheckCircle2, MessageCircle, Loader2 } from 'lucide-react';
+import { Send, CheckCircle2, MessageCircle, Loader2, AlertTriangle } from 'lucide-react';
 import { SERVICES } from '@/data/services';
-import { whatsappLink } from '@/lib/constants';
+import { whatsappLink, WEB3FORMS_KEY, isEmailDeliveryEnabled } from '@/lib/constants';
 import { useLang } from '@/hooks/useLang';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/Button';
@@ -15,6 +15,7 @@ export function ContactForm() {
   const { t } = useTranslation();
   const { lang } = useLang();
   const [submitted, setSubmitted] = useState(false);
+  const [sendError, setSendError] = useState(false);
 
   const schema = z.object({
     name: z.string().min(2, t('contact.errors.nameMin')),
@@ -35,14 +36,48 @@ export function ContactForm() {
   } = useForm<FormValues>({ resolver: zodResolver(schema) });
 
   const onSubmit = async (data: FormValues) => {
-    // No backend in this build: simulate delivery and hand off to WhatsApp.
-    await new Promise((r) => setTimeout(r, 900));
-    const summary =
-      lang === 'en'
-        ? `New quote request:\n\nName: ${data.name}\nCompany: ${data.company ?? '-'}\nPhone: ${data.phone}\nEmail: ${data.email}\nService: ${data.service ?? '-'}\n\n${data.message}`
-        : `Nova solicitação de orçamento:\n\nNome: ${data.name}\nEmpresa: ${data.company ?? '-'}\nTelefone: ${data.phone}\nE-mail: ${data.email}\nServiço: ${data.service ?? '-'}\n\n${data.message}`;
-    // Persist the prefilled WhatsApp link for the success screen CTA.
+    setSendError(false);
+
+    const isEn = lang === 'en';
+    const summary = isEn
+      ? `New quote request:\n\nName: ${data.name}\nCompany: ${data.company || '-'}\nPhone: ${data.phone}\nEmail: ${data.email}\nService: ${data.service || '-'}\n\n${data.message}`
+      : `Nova solicitação de orçamento:\n\nNome: ${data.name}\nEmpresa: ${data.company || '-'}\nTelefone: ${data.phone}\nE-mail: ${data.email}\nServiço: ${data.service || '-'}\n\n${data.message}`;
+
+    // Keep the prefilled WhatsApp link ready as a fallback/complement.
     setWaLink(whatsappLink(lang, summary));
+
+    // Deliver by email through Web3Forms (no backend needed) when configured.
+    if (isEmailDeliveryEnabled()) {
+      try {
+        const res = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS_KEY,
+            subject: `${isEn ? 'New quote request' : 'Nova solicitação de orçamento'} — ${data.name}`,
+            from_name: 'Vertex Studio',
+            replyto: data.email,
+            // Individual fields make the email easy to read.
+            Nome: data.name,
+            Empresa: data.company || '-',
+            Telefone: data.phone,
+            'E-mail': data.email,
+            Serviço: data.service || '-',
+            Mensagem: data.message,
+          }),
+        });
+        const json = (await res.json()) as { success?: boolean };
+        if (!json.success) throw new Error('web3forms error');
+      } catch {
+        // Email failed — surface the error and let the visitor use WhatsApp.
+        setSendError(true);
+        return;
+      }
+    } else {
+      // No email key yet: brief pause, then hand off to WhatsApp.
+      await new Promise((r) => setTimeout(r, 700));
+    }
+
     setSubmitted(true);
     reset();
   };
@@ -151,6 +186,26 @@ export function ContactForm() {
                 {...register('message')}
               />
             </Field>
+
+            {sendError && (
+              <div className="flex flex-col gap-3 rounded-xl border border-red-400/40 bg-red-500/10 p-4 sm:flex-row sm:items-center sm:justify-between">
+                <p className="flex items-start gap-2 text-sm text-red-200">
+                  <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
+                  {t('contact.form.error')}
+                </p>
+                <Button
+                  href={waLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  size="sm"
+                  variant="secondary"
+                  className="shrink-0"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  {t('cta.talkWhatsapp')}
+                </Button>
+              </div>
+            )}
 
             <Button type="submit" size="lg" disabled={isSubmitting} className="mt-1 w-full">
               {isSubmitting ? (

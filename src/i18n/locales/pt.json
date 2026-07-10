@@ -195,6 +195,7 @@
       "messagePlaceholder": "Conte sobre o seu projeto, objetivos e prazos...",
       "submit": "Enviar solicitação",
       "sending": "Enviando...",
+      "error": "Não foi possível enviar agora. Tente de novo ou fale direto no WhatsApp.",
       "success": "Mensagem recebida! Vamos te responder em breve.",
       "successHint": "Prefere agilizar? Fale com a gente agora no WhatsApp.",
       "sendAnother": "Enviar outra mensagem",

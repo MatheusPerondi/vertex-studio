@@ -195,6 +195,7 @@
       "messagePlaceholder": "Tell us about your project, goals and timeline...",
       "submit": "Send request",
       "sending": "Sending...",
+      "error": "We couldn't send it right now. Please try again or reach us on WhatsApp.",
       "success": "Message received! We'll get back to you shortly.",
       "successHint": "Want to speed things up? Chat with us now on WhatsApp.",
       "sendAnother": "Send another message",

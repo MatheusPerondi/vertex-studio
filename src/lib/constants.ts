@@ -30,6 +30,18 @@ export const ROUTES = {
   project: (slug: string) => `/projetos/${slug}`,
 } as const;
 
+/**
+ * Web3Forms access key — envia cada solicitação do formulário para o e-mail
+ * cadastrado (SITE.email). Gere a sua chave gratuita em https://web3forms.com.
+ * A chave é pública por design (só permite enviar para o SEU e-mail), então
+ * pode ficar no código com segurança. Enquanto for o placeholder, o formulário
+ * usa apenas o fallback de WhatsApp.
+ */
+export const WEB3FORMS_KEY = '9cbdc8d8-8169-4c50-9b17-5d207674ecc9';
+
+export const isEmailDeliveryEnabled = () =>
+  !!WEB3FORMS_KEY && !WEB3FORMS_KEY.startsWith('COLE_');
+
 export const SOCIAL = {
   instagram: 'https://instagram.com/vertexstudio',
   linkedin: 'https://linkedin.com/company/vertexstudio',
