@@ -4,6 +4,10 @@ Site premium de agência de Landing Pages e Sites Institucionais, construído pa
 
 **Slogan:** Landing Pages que transformam visitantes em clientes.
 
+- 🌐 **Produção:** https://vertexstudio-br.vercel.app
+- 📦 **Repositório:** https://github.com/MatheusPerondi/vertex-studio
+- 🚀 **Deploy:** automático a cada `push` na branch `main` (Vercel).
+
 ## Stack
 
 - **React 18 + TypeScript + Vite**
